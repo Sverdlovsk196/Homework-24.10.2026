@@ -1,4 +1,4 @@
-public class Main {
+public class HW_week_3 {
     void main() {
         BankAccount acc = new BankAccount("123456789");
         IO.println("Номер счёта: " + acc.getAccountNumber());
