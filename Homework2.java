@@ -14,14 +14,16 @@ public class Homework2 {
     }
 
     public static String diskr(int a, int b, int c) {
-        int d = b*b - 4*a*c;
-        if (d == 0) {
-            return ("Ответ: " + new String(String.valueOf(-b / (2 * a))));
-        } if (d > 0) {
-            return ("Ответ: x1 = " + new String(String.valueOf((-b + Math.sqrt(d))/(2*a))) + "; x2 = " + new String(String.valueOf((-b - Math.sqrt(d))/(2*a))));
-        } if (d < 0) {
-            return ("Корней нет");
+        int d = b * b - 4 * a * c;
+        if (d < 0) {
+            return "Корней нет";
         }
-        return "";
+        if (d == 0) {
+            double x = -b / (2.0 * a);
+            return "Ответ: x = " + x;
+        }
+        double x1 = (-b + Math.sqrt(d)) / (2.0 * a);
+        double x2 = (-b - Math.sqrt(d)) / (2.0 * a);
+        return "Ответ: x1 = " + x1 + "; x2 = " + x2;
     }
 }
